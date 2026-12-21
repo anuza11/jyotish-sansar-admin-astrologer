@@ -163,3 +163,13 @@ td small { font-size: 11px; }
   .stat-top { font-size: 12px; }
   .stat-card strong { font-size: 29px; }
 }
+
+.question-alert-backdrop{position:fixed;inset:0;background:rgba(24,18,12,.48);display:grid;place-items:center;padding:20px;z-index:9999}.question-alert-card{width:min(520px,100%);background:#fff;border-radius:18px;padding:28px;box-shadow:0 22px 70px #0003}.question-alert-card h2{margin:8px 0}.question-alert-card blockquote{margin:16px 0;padding:14px 16px;background:#fbf5eb;border-left:3px solid #b98a52;border-radius:8px;line-height:1.6}.question-alert-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+
+/* New incoming-question alert */
+.question-alert-backdrop{position:fixed;inset:0;background:rgba(24,18,12,.48);display:grid;place-items:center;padding:20px;z-index:9999}.question-alert-card{width:min(520px,100%);background:#fff;border-radius:18px;padding:28px;box-shadow:0 22px 70px #0003}.question-alert-card h2{margin:8px 0}.question-alert-card blockquote{margin:16px 0;padding:14px 16px;background:#fbf5eb;border-left:3px solid #b98a52;border-radius:8px;line-height:1.6}.question-alert-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}
+
+/* Incoming question notifications in the astrologer workspace */
+.sidebar nav a.has-unread { font-weight: 800; color: #fff; }
+.sidebar nav a.has-unread > span:not(.question-unread-badge) { font-weight: 800; }
+.question-unread-badge { margin-left: auto; min-width: 20px; height: 20px; padding: 0 6px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: #c49a52; color: #42131d; font-size: 11px; font-weight: 800; }
