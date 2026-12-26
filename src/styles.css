@@ -130,36 +130,3 @@ h1, h2, h3, h4, h5, h6,
 .sidebar-public-link:hover{background:#ffffff1c;border-color:#c49a52}
 @media(max-width:760px){.sidebar{width:210px;padding:20px 12px}.main{margin-left:210px}.topbar{padding:0 18px}}
 @media(max-width:560px){.sidebar{position:relative;width:100%;height:auto;inset:auto;padding:14px}.sidebar .brand{padding-bottom:15px}.sidebar nav{grid-template-columns:repeat(2,minmax(0,1fr))}.sidebar nav a{padding:9px;font-size:10px}.sidebar-bottom{margin-top:15px}.main{margin-left:0}.topbar{height:auto;min-height:78px;gap:12px;flex-wrap:wrap;padding:14px}.content{padding:18px}}
-
-/* Readability pass: match the customer dashboard's Lora / Cormorant typography. */
-:root { font-family: 'Lora', Georgia, serif; }
-body, button, input, select, textarea { font-family: 'Lora', Georgia, serif; }
-.sidebar nav a { font-size: 15px; }
-.side-label, .eyebrow { font-size: 12px; }
-.brand b { font-size: 19px; }
-.brand small { font-size: 10px; }
-.topbar h1 { font-size: 25px; }
-.profile b { font-size: 14px; }
-.profile small { font-size: 12px; }
-.page-heading h2 { font-size: 35px; }
-.page-heading p, .panel-head p { font-size: 14px; }
-.date-pill, .count-pill { font-size: 13px; }
-.stat-top { font-size: 14px; }
-.stat-card strong { font-size: 34px; }
-.stat-card small { font-size: 12px; }
-.panel-head h3 { font-size: 21px; }
-th { font-size: 11px; }
-td, td b { font-size: 13px; }
-td small { font-size: 11px; }
-.status { font-size: 11px; }
-.text-link, .primary, .secondary { font-size: 13px; }
-.small-button, .table-select { font-size: 12px; }
-.search-box input, .input { font-size: 14px; }
-.modal label, .login-card label { font-size: 13px; }
-.hint, .error { font-size: 12px; }
-@media(max-width:700px) {
-  .sidebar nav a { font-size: 14px; }
-  .page-heading h2 { font-size: 30px; }
-  .stat-top { font-size: 12px; }
-  .stat-card strong { font-size: 29px; }
-}
